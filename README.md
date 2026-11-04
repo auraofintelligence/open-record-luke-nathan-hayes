@@ -450,6 +450,8 @@ The [life record](docs/life-record.md#law-refusal-and-changing-direction) retain
 
 [Australian Law 2012 — Luke's Relevance](https://auraofintelligence.github.io/australian-law-2012-lukes-relevance/) presents the personal history and method. The [Australian Legal Engine](https://github.com/auraofintelligence/australian-legal-engine) gives that inquiry a software form: indexing held legislation, retrieving provisions, following cross-references and returning source-addressed text. The [legal-memory workbench](https://auraofintelligence.github.io/legal-memory-workbench/) is another connected tool in this development.
 
+The [Australian Household Bill Check](https://auraofintelligence.github.io/household-bill-check/) applies the same method to household contracts and recurring fees. It starts with the terms someone actually agreed to and follows them into legislation, an evidence-backed provider request or a community reform brief.
+
 The engine separates source handling from interpretation. It retrieves and quotes provisions, leaving interpretation and judgement to the person or tools working with the material. Its source editions and dates identify the historical legislation being searched.
 
 [P4A](https://p4a.xyz), the proposed **[Purple Party for Australia](https://p4a.xyz)** and wider civic work, connects legal understanding with participation, modelling, simulation and reform. Related routes include [P4A Oceania](https://auraofintelligence.github.io/p4a-oceania-cinema/) and [P4A Native Nations](https://auraofintelligence.github.io/p4a-native-nations-cinema/pages/site-map.html).
