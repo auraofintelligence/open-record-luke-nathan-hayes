@@ -2,13 +2,13 @@
 
 A guide to Luke Nathan Hayes's music, culture, personal intelligence, civic work and wider systems. The opening routes reflect current priorities; the subject directory and cross-links provide other ways through the collection. Earlier versions and original material are collected under [earlier editions and source archives](#earlier-editions-and-source-archives).
 
-**Reviewed 29 October 2026.** Projects are grouped by purpose, with their source code alongside the relevant websites and public wikis. Together they form a connected body of work, from personal learning and creative production to community capability and wider systems.
+**Reviewed 8 November 2026.** Projects are grouped by purpose, with their source code alongside the relevant websites and public wikis. The [latest public-work review](public-work-update-2026-11-08.md) adds nine project entries, dated dataset counts and source revisions. Together they form a connected body of work, from personal learning and creative production to community capability and wider systems.
 
 ## Start here
 
 | Interest | Start with |
 | --- | --- |
-| Shared vision | [UNGA81: A fair go in the age of intelligence](https://auraofintelligence.github.io/UNGA81-Luke-Hayes/) |
+| Shared vision | [Joyful Responsible Abundance](https://auraofintelligence.github.io/joyful-responsible-abundance/) and [UNGA81: A fair go in the age of intelligence](https://auraofintelligence.github.io/UNGA81-Luke-Hayes/) |
 | Music and production | [i C. infinity Music Universe](https://auraofintelligence.github.io/i-C-infinity-music-universe/), [lyrics and listening](../documents/music/README.md) and [Infinity Engine](https://auraofintelligence.github.io/infinity-engine/) |
 | Podcasts | [The Spirit Animal Podcast](https://auraofintelligence.github.io/spirit-animal-podcast/) and [Two Dogs Podcast](https://auraofintelligence.github.io/two-dogs-podcast-backend/) |
 | Community media | [Minjerribah Screen & Media Network](https://auraofintelligence.github.io/minjerribah-screen-media-network/), [Ready SET Co-op Media](https://auraofintelligence.github.io/ready-set-co-op-hyperlocal-media/) and [Straddie News](https://auraofintelligence.github.io/straddie-news/) |
@@ -18,6 +18,10 @@ A guide to Luke Nathan Hayes's music, culture, personal intelligence, civic work
 | Co-operatives and computing | [Ready SET Co-op Cultural Intelligence Node](https://auraofintelligence.github.io/ready-set-co-op-cultural-intelligence-node/index.html), focused on the missing middle; then the broader [Trust Hub](https://auraofintelligence.github.io/ready-set-co-op-trust-hub/) |
 | Contribution and livelihoods | [C-Hour Introduction](https://auraofintelligence.github.io/C-Hour-introduction/) and [Mutual Futures](https://auraofintelligence.github.io/mutual-futures/) |
 | Democracy | [P4A civic workbench](https://p4a.xyz/) for Australia ([Redlands](https://p4a.xyz/states/qld/councils/redland/index.html), [Victoria](https://p4a.xyz/states/vic/map/index.html)), [P4A Oceania Cinema](https://auraofintelligence.github.io/p4a-oceania-cinema/) and [P4A Native Nations Cinema](https://auraofintelligence.github.io/p4a-native-nations-cinema/) |
+| Participation and civic organising | [P4A committees and inquiries](https://auraofintelligence.github.io/p4a-xyz-committees-inquiries/) and the fictional [P4A membership preview](https://auraofintelligence.github.io/p4a-membership/) |
+| Everyday bills and contracts | [Australian Household Bill Check](https://auraofintelligence.github.io/household-bill-check/) |
+| Travel research and public discovery routes | [World Travel Patterns](https://auraofintelligence.github.io/world-travel-patterns/) and [Worldwide Contact System](https://auraofintelligence.github.io/outreach-cms/) |
+| Shared places and productive capacity | [Aura Civic Establishment](https://auraofintelligence.github.io/aura-civic-establishment/) and [Sovereign Capacity Lab](https://auraofintelligence.github.io/sovereign-capacity-lab/) |
 | Law and legal tooling | [Australian Law 2012: Luke's Relevance](https://auraofintelligence.github.io/australian-law-2012-lukes-relevance/), [Australian Legal Engine](https://github.com/auraofintelligence/australian-legal-engine) and [Legal Memory Workbench](https://auraofintelligence.github.io/legal-memory-workbench/) |
 | Sole-trader business | [Strange But True](https://auraofintelligence.github.io/strange-but-true/), supporting Luke's livelihood while the larger systems develop |
 | Island projects | [Minjerribah / Straddie subcategories](#minjerribah-straddie), including [7-Mile planning](https://seven-mile-planning-admin.auraofintelligence.chatgpt.site) |
@@ -46,6 +50,8 @@ A guide to Luke Nathan Hayes's music, culture, personal intelligence, civic work
 <a id="gajra-earth-and-international-cooperation"></a>
 
 ## Joyful Responsible Abundance and public contributions
+
+- **[Joyful Responsible Abundance](https://auraofintelligence.github.io/joyful-responsible-abundance/)**. Educational guide connecting the whole-system proposal, superintelligence and Australian sovereignty, with reading paths, two source papers, a searchable library and browser calculators. Evidence is dated 5 November 2026; future quantities remain conditional scenarios. [Source](https://github.com/auraofintelligence/joyful-responsible-abundance/blob/main/README.md).
 
 - **[A fair go in the age of intelligence](https://auraofintelligence.github.io/UNGA81-Luke-Hayes/)**. The wider invitation to Joyful Responsible Abundance: shared computing, livelihoods, personal and civic intelligence, international cooperation and the proposed July 2035 gathering. Includes reading chapters, the original contribution and a reference library. [Source](https://github.com/auraofintelligence/UNGA81-Luke-Hayes/blob/main/README.md).
 
@@ -86,6 +92,8 @@ Albums, podcasts, comedy, film, community screens and cultural gatherings. The [
 - **[Two Dogs Podcast](https://auraofintelligence.github.io/two-dogs-podcast-backend/)**. Blue Dog and Red Dog conversation world, with guest and episode builders, recurring scenes and recording tools. [Source](https://github.com/auraofintelligence/two-dogs-podcast-backend/blob/main/README.md).
 
 - **[Infinity Engine](https://auraofintelligence.github.io/infinity-engine/)**. Media pipeline for lyric videos, comics, micro-dramas, avatar courses and album visuals. [Source](https://github.com/auraofintelligence/infinity-engine/blob/main/README.md).
+
+- **[Infinity Creative Workshop](https://auraofintelligence.github.io/infinity-creative-workshop/)**. Training site for the proposed [Queens Council](https://auraofintelligence.github.io/500-Queens-VC-2026/), music videos, educational films, Blender and DaVinci Resolve. Practical exercises, provider comparisons, a dated cost calculator and a completion test lab support learning; production software and paid APIs run separately. [Source](https://github.com/auraofintelligence/infinity-creative-workshop/blob/main/README.md).
 
 - **[Loose Goose Comedy Engine](https://auraofintelligence.github.io/loose-goose-comedy-engine/)**. Browser tool for shaping remembered events into editable stand-up material and exporting working notes. [Source](https://github.com/auraofintelligence/loose-goose-comedy-engine/blob/main/README.md).
 
@@ -237,8 +245,6 @@ The local property and wellbeing proposals appear under [island health, care and
 
 - **[New Tori](https://auraofintelligence.github.io/new-tori/)**. Torus-ring sandbox with browser-session exports. [Source](https://github.com/auraofintelligence/new-tori/blob/main/README.md).
 
-- **[Test](https://auraofintelligence.github.io/test/)**. Visual-effects laboratory for an interactive cosmic background. [Source](https://github.com/auraofintelligence/test/blob/main/README.md).
-
 [Back to the section](#aura-genesis-and-care)
 
 [Back to subjects](#browse-by-subject)
@@ -256,6 +262,8 @@ The [local co-operative and computing projects](#island-cooperatives-and-local-c
 
 - **[Installing the Missing Middle](https://auraofintelligence.github.io/installing-the-missing-middle/)**. National infrastructure business proposal for community compute racks, backup power and useful heat recovery, connecting installation, maintenance, local ownership and 360/XR learning. Installations, host agreements and financing remain to be developed. [Source](https://github.com/auraofintelligence/installing-the-missing-middle/blob/main/README.md).
 
+- **[Aura Civic Establishment](https://auraofintelligence.github.io/aura-civic-establishment/)**. Planning site for a proposed 24/7 shared civic establishment, with 433 Logan Road, Stones Corner, as one candidate location. Programme overlaps, shared rooms and equipment, workforce, operating costs and optional computing are explored through source records, calculators and a reviewable brief. A tenancy, funding and operating service remain to be established. [Source](https://github.com/auraofintelligence/aura-civic-establishment/blob/main/README.md).
+
 - **[Escape Room Team Building](https://auraofintelligence.github.io/escape-room-team-building/)**. Business plan for a proposed Australian escape-room network connecting immersive experiences, tourism, paid local work and whole-of-life learning. It develops room installation, venue operations, network passes and a proposed two-room hosted pilot, with source records and financial assumptions. [Source](https://github.com/auraofintelligence/escape-room-team-building/blob/main/README.md).
 
 - **[RCC / RJC Job Ad Formula](https://auraofintelligence.github.io/RCC-RJC-Job-Ad-Formula/)**. Browser vacancy form that exports a Markdown brief for an employer's chosen AI, with platform-specific drafting fields and selection notes. Employers review and publish the resulting advertisements themselves; real employer trials remain to be carried out. [Source](https://github.com/auraofintelligence/RCC-RJC-Job-Ad-Formula/blob/main/README.md).
@@ -271,11 +279,17 @@ The [local co-operative and computing projects](#island-cooperatives-and-local-c
 
 - **[P4A civic workbench](https://p4a.xyz/)**. Current civic website: places, everyday issues, public records and connected proposals, including the [Redlands council journey](https://p4a.xyz/states/qld/councils/redland/index.html) and [Victorian electorate atlas](https://p4a.xyz/states/vic/map/index.html). [Source](https://github.com/auraofintelligence/p4a-xyz-cinema/blob/main/README.md).
 
+- **[P4A committees and inquiries](https://auraofintelligence.github.io/p4a-xyz-committees-inquiries/)**. Separate continuation of the [P4A civic workbench](https://p4a.xyz/) for parliamentary committees, inquiries and council participation. Records retain responsible bodies, source dates, invitation conditions and scoped archives; national coverage remains incomplete. The [dated review](public-work-update-2026-11-08.md#what-the-current-public-data-contains) records the current dataset counts. [Source](https://github.com/auraofintelligence/p4a-xyz-committees-inquiries/blob/main/README.md).
+
+- **[P4A: People & possibility](https://auraofintelligence.github.io/p4a-membership/)**. Fictional interactive preview of membership, civic projects, working groups, constitution drafting and voluntary contribution records. The public preview resets on reload and accepts no real memberships or payments. Live identity, storage and verification integrations remain development work; a draft constitution is not adopted. [Source](https://github.com/auraofintelligence/p4a-membership/blob/main/README.md).
+
 - **[Australian Law 2012: Luke's Relevance](https://auraofintelligence.github.io/australian-law-2012-lukes-relevance/)**. The 2012-13 filing-cabinet journey through licences and fine print, the resulting 61-document collection, and its connection to legal tooling and civic change. [Source](https://github.com/auraofintelligence/australian-law-2012-lukes-relevance/blob/main/README.md).
 
 - **[Australian Legal Engine](https://github.com/auraofintelligence/australian-legal-engine)**. Unfinished offline parser and provision-retrieval prototype demonstrated on the historical document collection. Current-law acquisition, version tracking and maintained national coverage remain development work.
 
 - **[Legal Memory Workbench](https://auraofintelligence.github.io/legal-memory-workbench/)**. Browser workbench for preparing local legal-information notes as structured Markdown for AI-assisted reading. [Source](https://github.com/auraofintelligence/legal-memory-workbench/blob/main/README.md).
+
+- **[Australian Household Bill Check](https://auraofintelligence.github.io/household-bill-check/)**. Browser workbench for reading bills and contract clauses, comparing provider offers, annualising fees and exporting a provider request or legal research brief. It applies [Luke's Relevance method](https://auraofintelligence.github.io/australian-law-2012-lukes-relevance/pages/the-method.html) and connects to the separate [Australian Legal Engine](https://github.com/auraofintelligence/australian-legal-engine). Its collective-bargaining strand remains a regional thought experiment. [Source](https://github.com/auraofintelligence/household-bill-check/blob/main/README.md).
 
 - **[SBT Profile Starter](https://auraofintelligence.github.io/sbt_profile_starter/)**. Eight-step browser tool for creating a portable civic profile as plain Markdown. [Source](https://github.com/auraofintelligence/sbt_profile_starter/blob/main/README.md).
 
@@ -316,6 +330,10 @@ The [life record](life-record.md) brings the later corrections together. The sit
 
 Funding and project development are grouped [near the top](#funding-grants-and-project-development).
 
+- **[World Travel Patterns](https://auraofintelligence.github.io/world-travel-patterns/)**. Place hierarchy and repeatable source-linked research for Australian passport holders, covering entry, local rules, culture, activities, permit zones, seasons, consular routes and events. The newer [generated status report](https://github.com/auraofintelligence/world-travel-patterns/blob/main/docs/STATUS.md) supplies dated coverage counts; records retain differing evidence quality and research gaps. [Source](https://github.com/auraofintelligence/world-travel-patterns/blob/main/README.md).
+
+- **[Worldwide Contact System](https://auraofintelligence.github.io/outreach-cms/)**. Public discovery routes, project-specific invitation drafts and Queensland international-link research connecting [GAJRA Earth](https://gajra.earth/), [P4A](https://p4a.xyz/) and the [Web3 Sensorium proposal](../documents/originals/Web3%20Sensorium%20for%20Science%20Debate.pdf). The public seed has no confirmed resident contacts or participating communities; routes and documented relationships remain leads for further inquiry. [Source](https://github.com/auraofintelligence/outreach-cms/blob/main/README.md).
+
 - **[Aura Tourism](https://auraofintelligence.github.io/aura-tourism/)**. Personal-intelligence tourism proposal linking music, sport, culture, nature and repeated reflection, beginning on Minjerribah and exploring a wider Australian pathway towards Brisbane 2032. Pilots, partnerships and services remain proposed. [Source](https://github.com/auraofintelligence/aura-tourism/blob/main/README.md).
 
 - **[Australian Visa Activity Atlas](https://auraofintelligence.github.io/Australian-visa-activity-atlas/)**. Source-led atlas of Australian entry and activity pathways, travel readiness and departure planning. [Source](https://github.com/auraofintelligence/Australian-visa-activity-atlas/blob/build/initial-atlas/README.md).
@@ -325,8 +343,6 @@ Funding and project development are grouped [near the top](#funding-grants-and-p
 - **[Australian World Travel](https://auraofintelligence.github.io/Australian-world-travel/)**. Earlier long-range every-country travel planner, with routes, contacts and document prompts. [Source](https://github.com/auraofintelligence/Australian-world-travel/blob/main/README.md).
 
 - **[Event Search QLD](https://auraofintelligence.github.io/event-search-QLD/)**. Event research page for South East Queensland topics including AI, robotics, governance, law and public policy. [Source](https://github.com/auraofintelligence/event-search-QLD/blob/main/README.md).
-
-- **[UN World Days](https://auraofintelligence.github.io/UN-world-days/)**. Browser calendar of international observances and moon phases, with calendar-file exports. [Source](https://github.com/auraofintelligence/UN-world-days/blob/main/README.md).
 
 [Back to subjects](#browse-by-subject)
 
@@ -343,8 +359,6 @@ Funding and project development are grouped [near the top](#funding-grants-and-p
 - **[Global Group Marriages](https://auraofintelligence.github.io/global-group-marriages/)**. Speculative story and design study of group relationships, consent, governance, AI and planetary stewardship. [Source](https://github.com/auraofintelligence/global-group-marriages/blob/main/README.md).
 
 - **[Strange But True Desire Atlas](https://auraofintelligence.github.io/strange-but-true-desire-atlas/)**. Atlas of readers, gatherings, markets and lawful travel routes for speculative love stories. [Source](https://github.com/auraofintelligence/strange-but-true-desire-atlas/blob/main/README.md).
-
-- **[Aura Studios](https://auraofintelligence.github.io/aura-studios/)**. Browser story engine for characters, places, beats, plot hooks and structured creative prompts. [Source](https://github.com/auraofintelligence/aura-studios/blob/main/README.md).
 
 - **[Grey Area Commons](https://auraofintelligence.github.io/grey-area-commons/)**. Adult-only, privacy-preserving Markdown question path for intimate connection and consent. [Source](https://github.com/auraofintelligence/grey-area-commons/blob/main/README.md).
 
@@ -365,6 +379,8 @@ Funding and project development are grouped [near the top](#funding-grants-and-p
 Place-specific longer-horizon proposals appear with [island infrastructure and making](#island-energy-transport-making-and-longer-horizons).
 
 - **[Extreme Matter Atlas](https://auraofintelligence.github.io/extreme-matter-atlas/)**. Interactive science atlas covering the periodic table, extreme atoms, crystal predictions, metamaterials and research questions. [Source](https://github.com/auraofintelligence/extreme-matter-atlas/blob/main/README.md).
+
+- **[Sovereign Capacity Lab](https://auraofintelligence.github.io/sovereign-capacity-lab/)**. Browser research and scenario laboratory linking mining, elemental materials, electricity, storage, repairable robots, manufacturing, housing and orbital infrastructure. It develops [Extreme Matter Atlas](https://auraofintelligence.github.io/extreme-matter-atlas/) and [Installing the Missing Middle](https://auraofintelligence.github.io/installing-the-missing-middle/) through editable resource and capacity calculations. Defaults are dated 7 November 2026; outputs are conditional scenarios. [Source](https://github.com/auraofintelligence/sovereign-capacity-lab/blob/main/README.md).
 
 - **[Virtual Solar Swarm](https://auraofintelligence.github.io/virtual-solar-swarm/)**. Mission-design models for 384 catalogued bodies, orbits, sensors, spacecraft budgets, communications and fleet renewal, with the 2019 Kolhapur origin story. [Source](https://github.com/auraofintelligence/virtual-solar-swarm/blob/main/README.md).
 
@@ -540,9 +556,9 @@ The [funding section](#funding-grants-and-project-development) contains the full
 
 - **[Straddie Capsule Surge Lab](https://auraofintelligence.github.io/straddie-capsule-surge-lab/)**. Capsule-hotel, health-surge, civic simulation and island-computing concept, with site choices left open. [Source](https://github.com/auraofintelligence/straddie-capsule-surge-lab/blob/main/README.md).
 
-- **[Straddie Space Station Simulator](https://auraofintelligence.github.io/straddie-space-station-simulator/)**. Browser simulation of a proposed terrestrial capsule habitat on a small Dunwich lot. [Source](https://github.com/auraofintelligence/straddie-space-station-simulator/blob/main/README.md).
+- **[Straddie Space Station Simulator](https://auraofintelligence.github.io/straddie-space-station-simulator/)**. Browser simulation of a proposed terrestrial capsule habitat on a small Dunwich lot. [Source](https://github.com/auraofintelligence/straddie-space-station-simulator/blob/main/README.md). **Repository archived; status checked 8 November 2026.**
 
-- **[Straddie Vitality Network Builders](https://auraofintelligence.github.io/straddie-vitality-network-builders/)**. Planning tools for HBOT, sauna, co-operative development and evidence notes. [Source](https://github.com/auraofintelligence/straddie-vitality-network-builders/blob/main/README.md).
+- **[Straddie Vitality Network Builders](https://auraofintelligence.github.io/straddie-vitality-network-builders/)**. Planning tools for HBOT, sauna, co-operative development and evidence notes. [Source](https://github.com/auraofintelligence/straddie-vitality-network-builders/blob/main/README.md). **Repository archived; status checked 8 November 2026.**
 
 - **[Amity Sauna Circle](https://auraofintelligence.github.io/amity-sauna-circle/)**. Private three-seat home-sauna booking demonstration with separate browser-local records. [Source](https://github.com/auraofintelligence/amity-sauna-circle/blob/main/README.md).
 
@@ -557,7 +573,7 @@ The [funding section](#funding-grants-and-project-development) contains the full
 
 - **[Bees and Allies](https://auraofintelligence.github.io/bees-and-allies/)**. Question-led proposal for a locally led bee-resilience lab with beekeepers and supporters. [Source](https://github.com/auraofintelligence/bees-and-allies/blob/main/README.md).
 
-- **[Minjerribah Wildlife Rescue](https://auraofintelligence.github.io/minjerribah-wildlife-rescue/)**. Wildlife-rescue map prototype developed with Claude; a project demonstration rather than an official response service. [Source](https://github.com/auraofintelligence/minjerribah-wildlife-rescue/blob/main/README.md).
+- **[Minjerribah Wildlife Rescue](https://auraofintelligence.github.io/minjerribah-wildlife-rescue/)**. Wildlife-rescue map prototype developed with Claude; a project demonstration rather than an official response service. [Source](https://github.com/auraofintelligence/minjerribah-wildlife-rescue/blob/main/README.md). **Repository archived; status checked 8 November 2026.**
 
 - **[Wildlife Rescue Minjerribah](https://github.com/auraofintelligence/wildlife-rescue-minjerribah)**. Offline-first smartphone prototype for wildlife reports and volunteer-response coordination.
 
@@ -633,7 +649,20 @@ These pages preserve earlier descriptions, plans and build history. A site remai
 
 ### Earlier website editions
 
-Expand a group to inspect its earlier builds. These are editorial history groups; only the three album-package repositories carry GitHub's archived flag.
+Expand a group to inspect its earlier builds. These are editorial history groups. GitHub's current archived flags are recorded separately in the [8 November inventory review](public-work-update-2026-11-08.md#repository-inventory-and-earlier-links).
+
+<details>
+<summary><strong>Earlier public links awaiting a new source check</strong></summary>
+
+The following descriptions and addresses were retained from the 29 October directory. Their repositories did not appear in the 8 November public inventory, so they are historical navigation rather than newly verified public sources.
+
+- **[Test](https://auraofintelligence.github.io/test/)**. Visual-effects laboratory for an interactive cosmic background. [Earlier source link](https://github.com/auraofintelligence/test/blob/main/README.md).
+
+- **[UN World Days](https://auraofintelligence.github.io/UN-world-days/)**. Browser calendar of international observances and moon phases, with calendar-file exports. [Earlier source link](https://github.com/auraofintelligence/UN-world-days/blob/main/README.md).
+
+- **[Aura Studios](https://auraofintelligence.github.io/aura-studios/)**. Browser story engine for characters, places, beats, plot hooks and structured creative prompts. [Earlier source link](https://github.com/auraofintelligence/aura-studios/blob/main/README.md).
+
+</details>
 
 <details>
 <summary><strong>Earlier personal and artist portfolios</strong></summary>
@@ -677,7 +706,7 @@ Expand a group to inspect its earlier builds. These are editorial history groups
 <details>
 <summary><strong>Earlier civic, government and regional models</strong></summary>
 
-- **[P4A Xyz](https://auraofintelligence.github.io/p4a_xyz/)**. Earlier civic scaffold and source lineage. The [current P4A civic workbench](https://p4a.xyz/) contains the later Redlands and Victorian electorate work. [Source](https://github.com/auraofintelligence/p4a_xyz/blob/main/README.md).
+- **[P4A Xyz](https://auraofintelligence.github.io/p4a_xyz/)**. Earlier civic scaffold and source lineage. The [current P4A civic workbench](https://p4a.xyz/) contains the later Redlands and Victorian electorate work. [Source](https://github.com/auraofintelligence/p4a_xyz/blob/main/README.md). **Repository archived; status checked 8 November 2026.**
 
 - **[P4Australia](https://auraofintelligence.github.io/P4Australia/)**. 2025 single-page political concept, preceding the [current civic website](https://p4a.xyz/). [Source](https://github.com/auraofintelligence/P4Australia/blob/main/README.md).
 
@@ -685,7 +714,7 @@ Expand a group to inspect its earlier builds. These are editorial history groups
 
 - **[Purple02](https://auraofintelligence.github.io/Purple02/)**. Earlier visual site architecture, preceding the [current civic website](https://p4a.xyz/). [Source](https://github.com/auraofintelligence/Purple02/blob/main/README.md).
 
-- **[P4A Oceania Expansion Lab](https://auraofintelligence.github.io/p4a-oceania-expansion-lab/)**. Earlier regional civic prototype. The [Oceania Cinema](https://auraofintelligence.github.io/p4a-oceania-cinema/) is its later cinematic build. [Source](https://github.com/auraofintelligence/p4a-oceania-expansion-lab/blob/main/README.md).
+- **[P4A Oceania Expansion Lab](https://auraofintelligence.github.io/p4a-oceania-expansion-lab/)**. Earlier regional civic prototype. The [Oceania Cinema](https://auraofintelligence.github.io/p4a-oceania-cinema/) is its later cinematic build. [Source](https://github.com/auraofintelligence/p4a-oceania-expansion-lab/blob/main/README.md). **Repository archived; status checked 8 November 2026.**
 
 - **[Aus Gov 2025](https://auraofintelligence.github.io/aus-gov-2025/)**. August 2025 minister and portfolio directory. Its names and contacts are a historical snapshot. [Source](https://github.com/auraofintelligence/aus-gov-2025/blob/main/README.md).
 
@@ -702,7 +731,9 @@ Expand a group to inspect its earlier builds. These are editorial history groups
 <a id="archived-music-package-repositories"></a>
 
 <details>
-<summary><strong>Earlier club prototypes and archived album packages</strong></summary>
+<summary><strong>Earlier club prototypes and historical album packages</strong></summary>
+
+The three album-package links below were recorded as archived in the earlier directory. None returned in the 8 November public inventory; their historical descriptions and source links are retained here.
 
 - **[PLFC 01](https://auraofintelligence.github.io/PLFC_01/)**. Early club-tool and committee-app prototype with deliberate placeholders. [Source](https://github.com/auraofintelligence/PLFC_01/blob/main/README.md).
 
@@ -722,9 +753,9 @@ Expand a group to inspect its earlier builds. These are editorial history groups
 
 ## Source and update notes
 
-The organisation and leading descriptions were reviewed on 19 October 2026 against current public READMEs and the [open record](../README.md). Public repository coverage was reviewed on 29 October 2026 against the complete paginated [public repository collection](https://github.com/auraofintelligence?tab=repositories), with additions checked against their READMEs and published reading routes. The review covered 183 public repositories; 182 are represented through the entries and sources above or the [open record](../README.md) itself. One public repository is intentionally omitted at the author's request. The [Project Atlas dataset](https://github.com/auraofintelligence/project-atlas/blob/main/data/projects.json), refreshed 9 October 2026, supplies the underlying catalogue and original-build history; the directory also includes later public work.
+The organisation and leading descriptions were reviewed on 19 October 2026, followed by a 29 October review of 183 public repositories. This update checked the complete paginated public inventory on 8 November: **185 public repositories, including five marked archived**. Nine newer entries were reviewed against pinned READMEs and their published reading routes. The [dated public-work review](public-work-update-2026-11-08.md) and [machine-readable source record](data/public-work-review-2026-11-08.json) retain the query, pagination, revisions and dataset counts. The existing author-requested editorial omission remains in place. The [Project Atlas dataset](https://github.com/auraofintelligence/project-atlas/blob/main/data/projects.json) remains a discovery and original-build-history source; this directory also includes later public work.
 
-Website and public-wiki addresses were checked on 29 October 2026. Content editions and substantive development determine the reading order; a later licence or repository-housekeeping commit does not make an old presentation current. Working apps, planning tools, research, fiction and proposals are described individually. Earlier-version claims remain attached to their sources.
+The earlier website and public-wiki addresses were checked on 29 October 2026; the nine additions were checked for this 8 November review. Five currently public repositories carry GitHub's archived flag: [P4A Xyz](https://github.com/auraofintelligence/p4a_xyz), [P4A Oceania Expansion Lab](https://github.com/auraofintelligence/p4a-oceania-expansion-lab), [Minjerribah Wildlife Rescue](https://github.com/auraofintelligence/minjerribah-wildlife-rescue), [Straddie Space Station Simulator](https://github.com/auraofintelligence/straddie-space-station-simulator) and [Straddie Vitality Network Builders](https://github.com/auraofintelligence/straddie-vitality-network-builders). Six earlier repository links did not return in the current public inventory and remain labelled as historical above. Content editions and substantive development determine the reading order; a later licence or repository-housekeeping commit does not make an old presentation current. Working apps, planning tools, research, fiction and proposals are described individually. Earlier-version claims remain attached to their sources.
 
 The [original GAJRA Earth domain](https://gajra.earth/) and separate [Infinity](https://auraofintelligence.github.io/GAJRA-earth-infinity/), [Claude](https://auraofintelligence.github.io/gajra-earth-claude-build/) and [Public Hub](https://auraofintelligence.github.io/gajra-earth-public-hub/) builds retain their own histories and addresses. The original domain still displays the earlier edition.
 

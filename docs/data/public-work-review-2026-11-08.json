@@ -1,0 +1,212 @@
+{
+  "schema_version": 1,
+  "review_date": "2026-11-08",
+  "timezone": "Australia/Brisbane",
+  "record_base_commit": "ed7c127f57fc23a24a84f71f8239e2dd500ec9cc",
+  "inventory": {
+    "source": "GitHub connected repository search",
+    "query": "user:auraofintelligence is:public",
+    "page_size": 100,
+    "pages_with_results": 2,
+    "page_counts": [
+      100,
+      85
+    ],
+    "terminal_page_count": 0,
+    "public_repositories": 185,
+    "non_archived_repositories": 180,
+    "archived_repositories": 5,
+    "new_directory_entries": 9,
+    "scope_note": "Repository visibility and archive flags are a dated observation. Historical directory links are retained separately. Existing editorial omissions are not reversed by this review."
+  },
+  "archived_repositories": [
+    {
+      "name": "minjerribah-wildlife-rescue",
+      "url": "https://github.com/auraofintelligence/minjerribah-wildlife-rescue",
+      "archived": true
+    },
+    {
+      "name": "p4a_xyz",
+      "url": "https://github.com/auraofintelligence/p4a_xyz",
+      "archived": true
+    },
+    {
+      "name": "p4a-oceania-expansion-lab",
+      "url": "https://github.com/auraofintelligence/p4a-oceania-expansion-lab",
+      "archived": true
+    },
+    {
+      "name": "straddie-space-station-simulator",
+      "url": "https://github.com/auraofintelligence/straddie-space-station-simulator",
+      "archived": true
+    },
+    {
+      "name": "straddie-vitality-network-builders",
+      "url": "https://github.com/auraofintelligence/straddie-vitality-network-builders",
+      "archived": true
+    }
+  ],
+  "new_directory_entries": [
+    {
+      "name": "infinity-creative-workshop",
+      "title": "Infinity Creative Workshop",
+      "repository_url": "https://github.com/auraofintelligence/infinity-creative-workshop",
+      "public_page": "https://auraofintelligence.github.io/infinity-creative-workshop/",
+      "created_at": "2026-10-29T23:42:20Z",
+      "pushed_at": "2026-10-30T09:46:58Z",
+      "description": "A joyful, practical training workshop for Queens Council, music videos, educational films, Blender and DaVinci Resolve.",
+      "reviewed_commit": "23b5d16a847b291927f932dcdf67a5b9e5cc50ee",
+      "readme_url": "https://github.com/auraofintelligence/infinity-creative-workshop/blob/23b5d16a847b291927f932dcdf67a5b9e5cc50ee/README.md"
+    },
+    {
+      "name": "world-travel-patterns",
+      "title": "World Travel Patterns",
+      "repository_url": "https://github.com/auraofintelligence/world-travel-patterns",
+      "public_page": "https://auraofintelligence.github.io/world-travel-patterns/",
+      "created_at": "2026-10-31T12:56:30Z",
+      "pushed_at": "2026-11-07T14:24:29Z",
+      "description": "A Luke × Claude travel research project for Australian passport holders, using repeatable, source-linked checks of entry, local laws, cultural protocols, permit zones, seasons, consular reach and events, with dated records and private trip windows.",
+      "reviewed_commit": "53bb131d7e023061255db2ddaf7cde4db608d5dd",
+      "readme_url": "https://github.com/auraofintelligence/world-travel-patterns/blob/53bb131d7e023061255db2ddaf7cde4db608d5dd/README.md"
+    },
+    {
+      "name": "outreach-cms",
+      "title": "Worldwide Contact System",
+      "repository_url": "https://github.com/auraofintelligence/outreach-cms",
+      "public_page": "https://auraofintelligence.github.io/outreach-cms/",
+      "created_at": "2026-10-31T13:24:34Z",
+      "pushed_at": "2026-11-07T04:48:31Z",
+      "description": "Worldwide contact workbench for GAJRA Earth, P4A and Web3 Sensorium, with a Google Sheets CMS, private contact workspace and GitHub Pages automations.",
+      "reviewed_commit": "5239410ff3b4076428a789ac7109940fab8e8990",
+      "readme_url": "https://github.com/auraofintelligence/outreach-cms/blob/5239410ff3b4076428a789ac7109940fab8e8990/README.md"
+    },
+    {
+      "name": "household-bill-check",
+      "title": "Australian Household Bill Check",
+      "repository_url": "https://github.com/auraofintelligence/household-bill-check",
+      "public_page": "https://auraofintelligence.github.io/household-bill-check/",
+      "created_at": "2026-11-04T13:47:26Z",
+      "pushed_at": "2026-11-04T14:23:03Z",
+      "description": "Australian browser workbench for tracing contract fine print to the law, challenging unexplained household fees and exploring collective bargaining through the Straddie Mutuals thought experiment.",
+      "reviewed_commit": "eb9692e6f74972cda2f548bf6ca374618b475957",
+      "readme_url": "https://github.com/auraofintelligence/household-bill-check/blob/eb9692e6f74972cda2f548bf6ca374618b475957/README.md"
+    },
+    {
+      "name": "joyful-responsible-abundance",
+      "title": "Joyful Responsible Abundance",
+      "repository_url": "https://github.com/auraofintelligence/joyful-responsible-abundance",
+      "public_page": "https://auraofintelligence.github.io/joyful-responsible-abundance/",
+      "created_at": "2026-11-05T13:02:22Z",
+      "pushed_at": "2026-11-05T15:25:26Z",
+      "description": "Educational guide to Joyful Responsible Abundance, superintelligence and Australian sovereignty. Connected proposals, public projects, source papers, calculators and pathways from everyday agency to global cooperation.",
+      "reviewed_commit": "45a5fcaf64f6fe5aec90743b3f6a4d3fa7916eea",
+      "readme_url": "https://github.com/auraofintelligence/joyful-responsible-abundance/blob/45a5fcaf64f6fe5aec90743b3f6a4d3fa7916eea/README.md"
+    },
+    {
+      "name": "p4a-xyz-committees-inquiries",
+      "title": "P4A committees and inquiries",
+      "repository_url": "https://github.com/auraofintelligence/p4a-xyz-committees-inquiries",
+      "public_page": "https://auraofintelligence.github.io/p4a-xyz-committees-inquiries/",
+      "created_at": "2026-11-06T07:01:01Z",
+      "pushed_at": "2026-11-07T13:26:42Z",
+      "description": "P4A committees, inquiries and public participation across Australia, starting with Minjerribah and Redland City. All committee directories, searchable participation, council routes, scoped archives and relevant P4A connections.",
+      "reviewed_commit": "b971e3fe9bb28d9d3c7093f6a6a74787c611e53c",
+      "readme_url": "https://github.com/auraofintelligence/p4a-xyz-committees-inquiries/blob/b971e3fe9bb28d9d3c7093f6a6a74787c611e53c/README.md"
+    },
+    {
+      "name": "p4a-membership",
+      "title": "P4A: People & possibility",
+      "repository_url": "https://github.com/auraofintelligence/p4a-membership",
+      "public_page": "https://auraofintelligence.github.io/p4a-membership/",
+      "created_at": "2026-11-07T13:18:34Z",
+      "pushed_at": "2026-11-07T13:31:04Z",
+      "description": "P4A custom membership and civic collaboration workspace: constitution workbench, contribution ledgers and Gamify Democracy. Strange But True Public Source Licence.",
+      "reviewed_commit": "745ba28d48a55985815bc69effa25d647e1a6954",
+      "readme_url": "https://github.com/auraofintelligence/p4a-membership/blob/745ba28d48a55985815bc69effa25d647e1a6954/README.md"
+    },
+    {
+      "name": "aura-civic-establishment",
+      "title": "Aura Civic Establishment",
+      "repository_url": "https://github.com/auraofintelligence/aura-civic-establishment",
+      "public_page": "https://auraofintelligence.github.io/aura-civic-establishment/",
+      "created_at": "2026-11-07T13:32:09Z",
+      "pushed_at": "2026-11-07T13:36:17Z",
+      "description": "A proposed 24/7 shared civic establishment: useful overlaps, building evidence, capacity calculators, workforce learning and local capability.",
+      "reviewed_commit": "1c2dc29799914019f4dbad7a812fb632c8af6853",
+      "readme_url": "https://github.com/auraofintelligence/aura-civic-establishment/blob/1c2dc29799914019f4dbad7a812fb632c8af6853/README.md"
+    },
+    {
+      "name": "sovereign-capacity-lab",
+      "title": "Sovereign Capacity Lab",
+      "repository_url": "https://github.com/auraofintelligence/sovereign-capacity-lab",
+      "public_page": "https://auraofintelligence.github.io/sovereign-capacity-lab/",
+      "created_at": "2026-11-07T09:54:02Z",
+      "pushed_at": "2026-11-07T13:32:26Z",
+      "description": "Interactive mining materials clean power repairable robotics and sovereign capacity scenarios by Luke Nathan Hayes",
+      "reviewed_commit": "fc5280fdcc6013836bb3bd432b2ce792dad6d2f1",
+      "readme_url": "https://github.com/auraofintelligence/sovereign-capacity-lab/blob/fc5280fdcc6013836bb3bd432b2ce792dad6d2f1/README.md"
+    }
+  ],
+  "datasets": [
+    {
+      "repository": "world-travel-patterns",
+      "reviewed_commit": "53bb131d7e023061255db2ddaf7cde4db608d5dd",
+      "path": "docs/STATUS.md",
+      "source_date": "2026-11-08",
+      "metrics": {
+        "places": 5916,
+        "countries_and_territories": 248,
+        "states_and_regions": 3551,
+        "other_places": 2117,
+        "places_with_any_record": 1519,
+        "pattern_records": 6151,
+        "individual_entries": 12568
+      },
+      "method": "Transcribed from the generated section, which is newer than the dated README overview. A place with a record is not fully researched; evidence labels and per-record dates remain essential."
+    },
+    {
+      "repository": "p4a-xyz-committees-inquiries",
+      "reviewed_commit": "b971e3fe9bb28d9d3c7093f6a6a74787c611e53c",
+      "paths": [
+        "data/registry.json",
+        "data/committees.json",
+        "data/councils.json"
+      ],
+      "source_date": "2026-11-07",
+      "metrics": {
+        "participation_records": 928,
+        "status_counts": {
+          "open": 542,
+          "ongoing": 128,
+          "closed": 13,
+          "upcoming": 104,
+          "unverified": 141
+        },
+        "parliamentary_committee_entries": 214,
+        "council_and_other_local_body_identities": 552
+      },
+      "method": "Counted arrays and exact status strings in the committed JSON. Registry entries include archived rounds. The 552 identities include 536 councils and 16 separately labelled local bodies or unincorporated areas, as explained in the source README. Counts do not establish exhaustive coverage or current submission eligibility."
+    },
+    {
+      "repository": "outreach-cms",
+      "reviewed_commit": "5239410ff3b4076428a789ac7109940fab8e8990",
+      "path": "data/seed.json",
+      "source_date": "2026-11-07",
+      "metrics": {
+        "projects": 18,
+        "public_discovery_routes": 41,
+        "reference_places": 257,
+        "queensland_international_links": 83,
+        "confirmed_resident_contacts": 0,
+        "participating_communities": 0
+      },
+      "method": "Counted arrays and summed aggregate fields in the public seed only. Routes and documented international links do not establish confirmed contacts, active relationships or partnerships."
+    }
+  ],
+  "review_limits": [
+    "New project descriptions were checked against pinned public READMEs and their published website routes.",
+    "Working browser interfaces, fictional previews, planning tools and conditional scenarios retain distinct descriptions.",
+    "Private contact records and unpublished source material were not used.",
+    "Archived source documents and the music collection were not rewritten."
+  ]
+}
