@@ -1,4 +1,4 @@
-# Luke Nathan Hayes — an open record of a life and a connected body of work
+# Luke Nathan Hayes - an open record of a life and a connected body of work
 
 **A starting point for investigative journalists, long-form writers, researchers, documentary makers and anyone trying to understand the person behind the projects.**
 
@@ -8,6 +8,10 @@ This record draws on Luke's public autobiographical material, original documents
 
 **Updated: 8 November 2026 · [Latest public work and data](docs/public-work-update-2026-11-08.md) · [Life and source record](docs/life-record.md) · [Website directory](docs/website-directory.md) · [Original document archive](documents/README.md) · [Contact Luke](#contact-luke)**
 
+## Later connected-work directory pointers (1 December 2026)
+
+The dated 8 November life and work record is retained. For subsequent repository development, consult [Project Atlas](https://auraofintelligence.github.io/project-atlas/), the [Document Timeline Experiment](https://github.com/auraofintelligence/document-timeline-experiment), [Missing Middle Infrastructure](https://github.com/auraofintelligence/missing-middle-infrastructure), [Missing Middle Command Centre](https://github.com/auraofintelligence/missing-middle-command-centre), [Missing Middle Financing](https://github.com/auraofintelligence/missing-middle-financing), and [Sandy Sports Club](https://github.com/auraofintelligence/Sandy-Sports-Club). These are distinct later workbenches and planning/implementation records, not changes to the author's historical biographical claims. Review each project's own status and source date. The [P4A membership governance matrix](https://github.com/auraofintelligence/p4a-membership/blob/main/docs/ONBOARDING-GOVERNANCE-MATRIX.md) connects related public pathways without claiming live enrolment.
+
 ## Where to begin
 
 For an introduction to the person, open **[The Mind Behind the Man](https://auraofintelligence.github.io/luke-nathan-hayes-man-and-mind/)**, **[Lifetime Memory Map](https://auraofintelligence.github.io/lifetime-memory-map/)** and **[Luke's World of Work Experience](https://auraofintelligence.github.io/Lukes-world-of-work-experience/#history)**. They offer a self-portrait, a remembered life and a corrected work history. The self-portrait has a [text sitemap](https://auraofintelligence.github.io/luke-nathan-hayes-man-and-mind/sitemap.html#top); the work site has a readable history alongside its illustrated map. The [life and source record](docs/life-record.md) follows individual memories, journeys, volunteering and personal intentions back to their published sources.
@@ -16,7 +20,7 @@ The earlier personal websites add other parts of that picture. **[LukeCatalyst.c
 
 For the early documentary evidence, the [Luke Catalyst work-history page](https://lukecatalyst.com/work-history/) embeds [Luke's Certs and Licences](https://lukecatalyst.com/wp-content/uploads/2022/05/Lukes-Certs-and-Licences.pdf). The scans include school results, automotive and business qualifications, employment references and a Glastonbury crew pass. The [education and work section below](#education-practical-work-and-volunteering) points to particular pages.
 
-For the connected argument, the most useful longer starting documents are [When Redlands Discovers Luke Hayes, version 4.0](documents/originals/When_Redlands_Discovers_Luke_Hayes_v4.0.pdf), [Joyful Responsible Abundance — Human and Superintelligence Alignment](documents/originals/Joyful_Responsible_Abundance_Human_and_SI_Alignment_Revised.pdf), and [Community Hours and Joyful Responsible Abundance, planning edition 5](documents/originals/C-Hour-Joyful-Responsible-Abundance-Plan.pdf). They approach the same collection through public storytelling, personal intelligence and community participation.
+For the connected argument, the most useful longer starting documents are [When Redlands Discovers Luke Hayes, version 4.0](documents/originals/When_Redlands_Discovers_Luke_Hayes_v4.0.pdf), [Joyful Responsible Abundance - Human and Superintelligence Alignment](documents/originals/Joyful_Responsible_Abundance_Human_and_SI_Alignment_Revised.pdf), and [Community Hours and Joyful Responsible Abundance, planning edition 5](documents/originals/C-Hour-Joyful-Responsible-Abundance-Plan.pdf). They approach the same collection through public storytelling, personal intelligence and community participation.
 
 The newer **[Joyful Responsible Abundance educational site](https://auraofintelligence.github.io/joyful-responsible-abundance/)** brings the connected proposals together with a paper on superintelligence and Australian sovereignty, dated sources and browser calculators. The **[8 November public-work review](docs/public-work-update-2026-11-08.md)** follows nine added public projects, their development status and the current travel, civic-participation and public-discovery datasets. Its [source record](docs/data/public-work-review-2026-11-08.json) pins the revisions examined.
 
@@ -100,7 +104,7 @@ Travel belongs to the personal history as well as the proposed future. The publi
 
 | Country | Recorded journeys and experiences |
 | --- | --- |
-| **United Kingdom — England and Wales** | Working holiday based in England; London, Glastonbury, Stonehenge, Leeds and Bournemouth; the Cardiff Ball in Wales. |
+| **United Kingdom - England and Wales** | Working holiday based in England; London, Glastonbury, Stonehenge, Leeds and Bournemouth; the Cardiff Ball in Wales. |
 | **New Zealand** | Two weeks in Rotorua in 2006, including a Tamaki Māori ceremony. |
 | **Singapore** | Two journey entries around 2009 and 2010; the map leaves the length of each stay unspecified. |
 | **Malaysia** | Sabah and Sipadan, recorded around 2009. |
@@ -140,11 +144,11 @@ The documents trace the work from personal legal inquiry and early geometric int
 | Period or dated material | Development visible in the record |
 | --- | --- |
 | **2012-2013: self-directed legal inquiry** | Six months of reading legislation and examining the fine print in his own paperwork. Tax, companies, welfare, work, property and public authority become a larger study of how the rules fit together. [Date clarified on 19 October 2026](docs/life-record.md#law-reading-2012-2013). |
-| **2013–2016 — [I Choose Infinity](https://web.archive.org/web/20131216085916/http://ichooseinfinity.com:80/)** | Archived pages describe a two-day learning programme, a six-week community challenge, [Verse Box](https://web.archive.org/web/20140511061053/http://ichooseinfinity.com/verse-box/), a personal digital guide, legislative data visualisation, island food and technology proposals, and a later practical web-services portfolio. |
-| **15 July 2014 — [The Constitutional Matrix of Participation](documents/supplementary/The_Constitutional_Matrix_of_Participation_2014.pdf)**, discussed in the Redlands narrative | Personal values, experiences, goals and family history are organised through geometric forms and colours, connecting reflection with learning, creativity and participation. |
+| **2013–2016 - [I Choose Infinity](https://web.archive.org/web/20131216085916/http://ichooseinfinity.com:80/)** | Archived pages describe a two-day learning programme, a six-week community challenge, [Verse Box](https://web.archive.org/web/20140511061053/http://ichooseinfinity.com/verse-box/), a personal digital guide, legislative data visualisation, island food and technology proposals, and a later practical web-services portfolio. |
+| **15 July 2014 - [The Constitutional Matrix of Participation](documents/supplementary/The_Constitutional_Matrix_of_Participation_2014.pdf)**, discussed in the Redlands narrative | Personal values, experiences, goals and family history are organised through geometric forms and colours, connecting reflection with learning, creativity and participation. |
 | **2017 learning progression**, identified in the teacher-training sources | Physical, environmental, spiritual and cultural selves form part of the lineage of later [Aura](https://auraofintelligence.github.io/) learning designs. |
-| **2022 — [Motivation & Toolbox](documents/supplementary/Lukes_2022_Motivation_and_Toolbox.pdf)** | Personal hopes, fears and desired freedoms appear beside the hardware, software and creative tools Luke had assembled. |
-| **July 2023 — [Aura](https://auraofintelligence.github.io/) version 7; [What Would You Choose 2023](documents/supplementary/What_Would_You_Choose_2023.pdf)** | Presentations connect an evolving personal interface with AI, blockchain, virtual worlds, life choices, Sudden Life Gaming and [Joyful Responsible Abundance](#the-purpose-connecting-the-projects). |
+| **2022 - [Motivation & Toolbox](documents/supplementary/Lukes_2022_Motivation_and_Toolbox.pdf)** | Personal hopes, fears and desired freedoms appear beside the hardware, software and creative tools Luke had assembled. |
+| **July 2023 - [Aura](https://auraofintelligence.github.io/) version 7; [What Would You Choose 2023](documents/supplementary/What_Would_You_Choose_2023.pdf)** | Presentations connect an evolving personal interface with AI, blockchain, virtual worlds, life choices, Sudden Life Gaming and [Joyful Responsible Abundance](#the-purpose-connecting-the-projects). |
 | **[Blend Aura to Unity](documents/originals/Blend%20Aura%20to%20Unity.pdf)**, an earlier technical and conversational record | Toroidal geometry, data attached to surfaces, memory organisation and VR interaction are explored through Blender and Unity approaches. |
 | **2026 policy papers** | Local government funding, community contribution, civic compute, national security and Pacific co-operation are connected through separate submissions. |
 | **September 2026 plans** | [C-Hour](https://auraofintelligence.github.io/C-Hour-introduction/) planning edition 5, the [Queens](https://auraofintelligence.github.io/500-Queens-VC-2026/) planning document and the [Claytons Road proposal](https://auraofintelligence.github.io/Anglican-Diocese-82-Claytons-Amity/) give particular social, enterprise and local forms to the larger ideas. |
@@ -342,7 +346,7 @@ Luke identifies the **[MMEIC](#what-exists-and-what-is-still-proposed) documenta
 
 | Local thread | Purpose in the collection | Entry point |
 | --- | --- | --- |
-| Community clubs | Reduce administration and distribute practical responsibility | [Community Club Builder — Sandy Sports](https://auraofintelligence.github.io/community-club-builder-sandy-sports/) |
+| Community clubs | Reduce administration and distribute practical responsibility | [Community Club Builder - Sandy Sports](https://auraofintelligence.github.io/community-club-builder-sandy-sports/) |
 | [Ballow Road](https://auraofintelligence.github.io/ballow-road-sand-screen-hub/) | Possible compute, media, learning and community activity | [Ballow Road Sand Screen Hub](https://auraofintelligence.github.io/ballow-road-sand-screen-hub/) |
 | Ferry-terminal information | Open data, modelling, civic learning and transport questions | [Dunwich/Gumpi Ferry Terminal Open Data Lab](https://auraofintelligence.github.io/dunwich-gumpi-ferry-terminal-open-data-lab/) |
 | Place models | Scanning, digital twins and learning through local environments | [Straddie Digital Twin Builders](https://auraofintelligence.github.io/straddie-digital-twin-builders/) |
@@ -419,7 +423,7 @@ The paper offers an **indicative AUD100 million Civic Empowerment on-ramp**. Its
 
 It proposes comparing different settings and ownership arrangements, building from existing local capacities and leaving participants able to adapt, pause or refuse. The central connection is between shared capability and continuing authority close to the people affected.
 
-The earlier **[B.E.L.A.U. Protopian Gambit — Pacific Discussion Paper](documents/supplementary/BE_LAU_Protopian_Gambit_Pacific_Discussion_Paper_2026.docx)**, dated **21 August 2026**, makes the Pacific synthesis explicit: food, care, community capability, youth futures, sovereignty, the Blue Pacific and civilisation beyond Earth. Its Word revision includes later August edits. It is a separate personal discussion paper in the development of the [Vuvale](documents/originals/Fiji_Australia_Vuvale_Union_Submission_Luke_Nathan_Hayes_2026.docx) proposal.
+The earlier **[B.E.L.A.U. Protopian Gambit - Pacific Discussion Paper](documents/supplementary/BE_LAU_Protopian_Gambit_Pacific_Discussion_Paper_2026.docx)**, dated **21 August 2026**, makes the Pacific synthesis explicit: food, care, community capability, youth futures, sovereignty, the Blue Pacific and civilisation beyond Earth. Its Word revision includes later August edits. It is a separate personal discussion paper in the development of the [Vuvale](documents/originals/Fiji_Australia_Vuvale_Union_Submission_Luke_Nathan_Hayes_2026.docx) proposal.
 
 <a id="unga81-and-gajra-earth"></a>
 
@@ -452,7 +456,7 @@ The legal work begins in Luke's account of reading rules that affected his own l
 
 The [life record](docs/life-record.md#law-refusal-and-changing-direction) retains the more specific history: his interest in Canadian freeman ideas, reading more than fifty Acts, and his recollection of stopping voting and lodging tax returns during the earlier anti-establishment period. The [I Choose Infinity archive](docs/ichooseinfinity-history.md) preserves the arguments he published then. Luke now describes a direction of **radical overcompliance**, connecting detailed knowledge of the rules with constructive, practical routes through them.
 
-[Australian Law 2012 — Luke's Relevance](https://auraofintelligence.github.io/australian-law-2012-lukes-relevance/) presents the personal history and method. The [Australian Legal Engine](https://github.com/auraofintelligence/australian-legal-engine) gives that inquiry a software form: indexing held legislation, retrieving provisions, following cross-references and returning source-addressed text. The [legal-memory workbench](https://auraofintelligence.github.io/legal-memory-workbench/) is another connected tool in this development.
+[Australian Law 2012 - Luke's Relevance](https://auraofintelligence.github.io/australian-law-2012-lukes-relevance/) presents the personal history and method. The [Australian Legal Engine](https://github.com/auraofintelligence/australian-legal-engine) gives that inquiry a software form: indexing held legislation, retrieving provisions, following cross-references and returning source-addressed text. The [legal-memory workbench](https://auraofintelligence.github.io/legal-memory-workbench/) is another connected tool in this development.
 
 The [Australian Household Bill Check](https://auraofintelligence.github.io/household-bill-check/) applies the same method to household contracts and recurring fees. It starts with the terms someone actually agreed to and follows them into legislation, an evidence-backed provider request or a community reform brief.
 
@@ -615,9 +619,9 @@ The source files were found in the author’s Documents, Downloads, local downlo
 
 | Source family | Documents available here |
 | --- | --- |
-| Personal intelligence and learning | [Aura Teacher Training — 60 Days](documents/originals/Aura_Teacher_Training_60_Days.pdf) · [Aura Genesis Protocol — Edition 2](documents/originals/Aura_Genesis_Protocol_Game_Design_Document_V2.pdf) · [Blend Aura to Unity](documents/originals/Blend%20Aura%20to%20Unity.pdf) · [Human and Superintelligence Alignment](documents/originals/Joyful_Responsible_Abundance_Human_and_SI_Alignment_Revised.pdf) |
-| Music and lyrics | [A Protopian Gambit — 50-page fourth-album lyrics](documents/originals/4th%20i%20C.%20infinity%20album%20%2824%29%20A%20Protopian%20Gambit%20%2824%20lyrics%29.pdf) · [Straddie Fun — fifth-album lyrics](documents/originals/Straddie%20Fun%205th%20Album.pdf) |
-| Policy and public submissions | [Local government funding](documents/originals/Local%20Government%202Funding%20Inquiry%20Submission.pdf) · [AUKUS Public Inquiry](documents/originals/AUKUS_Public_Inquiry_Submission_Luke_Nathan_Hayes_2026.docx) · [A Fair Go for the AI Age — Postcode-Level Compute](documents/originals/A%20Fair%20Go%20for%20the%20AI%20Age_%20Postcode-Level%20Sovereign%20Compute%20as%20Shared%20National%20Infrastructure.docx) · [Veitacini Treaty](documents/originals/Ocean_of_Peace_Alliance_Veitacini_Treaty_Submission_Luke_Nathan_Hayes_2026.docx) · [Vuvale Union](documents/originals/Fiji_Australia_Vuvale_Union_Submission_Luke_Nathan_Hayes_2026.docx) |
+| Personal intelligence and learning | [Aura Teacher Training - 60 Days](documents/originals/Aura_Teacher_Training_60_Days.pdf) · [Aura Genesis Protocol - Edition 2](documents/originals/Aura_Genesis_Protocol_Game_Design_Document_V2.pdf) · [Blend Aura to Unity](documents/originals/Blend%20Aura%20to%20Unity.pdf) · [Human and Superintelligence Alignment](documents/originals/Joyful_Responsible_Abundance_Human_and_SI_Alignment_Revised.pdf) |
+| Music and lyrics | [A Protopian Gambit - 50-page fourth-album lyrics](documents/originals/4th%20i%20C.%20infinity%20album%20%2824%29%20A%20Protopian%20Gambit%20%2824%20lyrics%29.pdf) · [Straddie Fun - fifth-album lyrics](documents/originals/Straddie%20Fun%205th%20Album.pdf) |
+| Policy and public submissions | [Local government funding](documents/originals/Local%20Government%202Funding%20Inquiry%20Submission.pdf) · [AUKUS Public Inquiry](documents/originals/AUKUS_Public_Inquiry_Submission_Luke_Nathan_Hayes_2026.docx) · [A Fair Go for the AI Age - Postcode-Level Compute](documents/originals/A%20Fair%20Go%20for%20the%20AI%20Age_%20Postcode-Level%20Sovereign%20Compute%20as%20Shared%20National%20Infrastructure.docx) · [Veitacini Treaty](documents/originals/Ocean_of_Peace_Alliance_Veitacini_Treaty_Submission_Luke_Nathan_Hayes_2026.docx) · [Vuvale Union](documents/originals/Fiji_Australia_Vuvale_Union_Submission_Luke_Nathan_Hayes_2026.docx) |
 | Local and regional plans | [82 Claytons Road](documents/originals/82-Claytons-Road-Anglican-Partnership-Proposal.pdf) · [C-Hour planning edition 5](documents/originals/C-Hour-Joyful-Responsible-Abundance-Plan.pdf) · [Oceania Health and AI Surge Plan](documents/originals/Oceania%20Health%20and%20AI%20Surge%20Plan.pdf) · [When Redlands Discovers Luke Hayes v4.0](documents/originals/When_Redlands_Discovers_Luke_Hayes_v4.0.pdf) · [Queens Venture Capital Planning Document](documents/originals/queens-venture-capital-planning-document.pdf) |
 | Technical and scientific specifications | [Sovereign Space Builder Part 2](documents/originals/Sovereign%20Space%20Builder%20part%202%20Full%20System%20Specification.pdf) · [Web3 Sensorium for Science Debate](documents/originals/Web3%20Sensorium%20for%20Science%20Debate.pdf) |
 
@@ -660,7 +664,7 @@ The [reporting guide and source register](docs/reporting-guide.md) develops thos
 
 ## Contact Luke
 
-**Email: [auraofintelligence@gmail.com](mailto:auraofintelligence@gmail.com)** — the address published on [Meet Luke](https://auraofintelligence.github.io/meet-luke/).
+**Email: [auraofintelligence@gmail.com](mailto:auraofintelligence@gmail.com)** - the address published on [Meet Luke](https://auraofintelligence.github.io/meet-luke/).
 
 Other routes are [LinkedIn](https://www.linkedin.com/in/lukecatalyst/) and the [Aura contact page](https://auraofintelligence.github.io/contact.html).
 
