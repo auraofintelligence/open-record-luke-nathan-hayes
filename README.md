@@ -664,9 +664,9 @@ The [reporting guide and source register](docs/reporting-guide.md) develops thos
 
 ## Contact Luke
 
-**Email: [auraofintelligence@gmail.com](mailto:auraofintelligence@gmail.com)** - the address published on [Meet Luke](https://auraofintelligence.github.io/meet-luke/).
+**[strangebuttrue.xyz](https://strangebuttrue.xyz)**
 
-Other routes are [LinkedIn](https://www.linkedin.com/in/lukecatalyst/) and the [Aura contact page](https://auraofintelligence.github.io/contact.html).
+Other routes are [LinkedIn](https://www.linkedin.com/in/lukecatalyst/) but he barely uses it.
 
 For an interview or document enquiry, include your name, outlet or project, the thread you are following, the passage or file you want to discuss, and any deadline. Corrections can identify the existing wording, the supporting material and what needs to change. Send private correspondence directly to Luke.
 
