@@ -664,7 +664,7 @@ The [reporting guide and source register](docs/reporting-guide.md) develops thos
 
 ## Contact Luke
 
-**[strangebuttrue.xyz](https://strangebuttrue.xyz)**
+**[strangebuttrue.xyz](https://strangebuttrue.xyz)** or X at **[@Choose_Infinity](https://x.com/Choose_Infinity)**.
 
 Other routes are [LinkedIn](https://www.linkedin.com/in/lukecatalyst/) but he barely uses it.
 
